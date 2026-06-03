@@ -1,0 +1,113 @@
+@import 'tailwindcss';
+@import "tw-animate-css";
+
+@layer base {
+  * {
+    @apply border-border
+  }
+}
+
+:root {
+  --background: oklch(0.98 0.005 240);
+  --foreground: oklch(0.16 0.03 252);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.16 0.03 252);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.16 0.03 252);
+
+  --primary: oklch(0.16 0.03 252);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.38 0.05 232);
+  --secondary-foreground: oklch(1 0 0);
+  --muted: oklch(0.95 0.005 240);
+  --muted-foreground: oklch(0.47 0.06 220);
+  --accent: oklch(0.80 0.12 75);
+  --accent-foreground: oklch(0.16 0.03 252);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(1 0 0);
+
+  --border: oklch(0.90 0.005 240);
+  --input: oklch(0.90 0.005 240);
+  --ring: oklch(0.80 0.12 75);
+
+  --teal: oklch(0.47 0.06 220);
+  --teal-foreground: oklch(1 0 0);
+  --blue: oklch(0.38 0.05 232);
+  --blue-foreground: oklch(1 0 0);
+  --gold: oklch(0.80 0.12 75);
+  --gold-foreground: oklch(0.16 0.03 252);
+  
+  --work-iq: oklch(0.56 0.14 252);
+  --fabric-iq: oklch(0.68 0.10 203);
+  --foundry-iq: oklch(0.50 0.14 290);
+
+  --radius: 0.5rem;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  
+  --color-teal: var(--teal);
+  --color-teal-foreground: var(--teal-foreground);
+  --color-blue: var(--blue);
+  --color-blue-foreground: var(--blue-foreground);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  
+  --color-work-iq: var(--work-iq);
+  --color-fabric-iq: var(--fabric-iq);
+  --color-foundry-iq: var(--foundry-iq);
+
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) * 1.5);
+  --radius-xl: calc(var(--radius) * 2);
+  --radius-2xl: calc(var(--radius) * 3);
+  --radius-full: 9999px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  
+  h1, h2, .serif {
+    font-family: 'Crimson Pro', Georgia, serif;
+  }
+}
+
+.gradient-progress {
+  background: linear-gradient(90deg, 
+    oklch(0.80 0.12 75) 0%, 
+    oklch(0.56 0.14 252) 50%, 
+    oklch(0.50 0.14 290) 100%
+  );
+}
+
+.ocean-gradient {
+  background: linear-gradient(135deg,
+    oklch(0.16 0.03 252) 0%,
+    oklch(0.38 0.05 232) 50%,
+    oklch(0.47 0.06 220) 100%
+  );
+}

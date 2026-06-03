@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* =============================================================================
+   Financial Services Risk Agentic Demos — global styles
+   Theme tokens come from C in App.tsx, but a few base rules live here.
+============================================================================= */
+
+@layer base {
+  :root {
+    --color-navy: #0A1F44;
+    --color-blue: #065A82;
+    --color-teal: #1C7293;
+    --color-gold: #F7B538;
+    --color-slate: #F5F8FB;
+    --color-work-iq: #0078D4;
+    --color-fabric-iq: #00ADB5;
+    --color-foundry-iq: #7346C8;
+  }
+
+  html, body {
+    font-family: 'Segoe UI', Calibri, system-ui, -apple-system, Arial, sans-serif;
+    background: #ffffff;
+    color: #1A1A1A;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-serif {
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+}
+
+/* Keep focused buttons visible without forcing default browser ring */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Smooth scroll for in-page anchors */
+html { scroll-behavior: smooth; }
